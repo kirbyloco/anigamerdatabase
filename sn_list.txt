@@ -1,6 +1,13 @@
 53293 all CLANNAD ～After Story～
 48383 all 關於我轉生變成史萊姆這檔事 第四季
 44280 all 蠟筆小新 電視版
+51871 all 重生者的魔法一定要特別 第二季
+51870 all 獸王武神丹帝拜恩
+51868 all 新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰
+51689 all 轉生就是劍 第二季
+51867 all 偵探已經，死了。Season 2
+51865 all 佐佐木與文鳥小嗶 Season 2
+51866 all 世界最強的魔女，就此開始
 51930 all 闇機 DARK MACHINE
 52124 all 赤河戀影
 45591 all 彈珠汽水瓶裡的千歲同學
@@ -45,14 +52,7 @@
 51901 all 鐵旅！meet with 鐵道少女
 49963 all 遭到流放的轉生重騎士憑藉遊戲知識大開無雙
 51705 all FX 戰士久留美
-51871 all 重生者的魔法一定要特別 第二季
-51870 all 獸王武神丹帝拜恩
-51868 all 新網球王子 U-17 WORLD CUP 世界盃決賽成員決定戰
-51689 all 轉生就是劍 第二季
 51872 all 魔法騎士雷阿斯
-51867 all 偵探已經，死了。Season 2
-51865 all 佐佐木與文鳥小嗶 Season 2
-51866 all 世界最強的魔女，就此開始
 51881 all 暗部共生少女
 18372 all KILL la KILL
 53264 all 電影 哆啦A夢 大雄與日本的誕生
@@ -395,8 +395,8 @@
 45653 all 藍色管弦樂 第二季
 47769 all EVERYDAY HOST CLUB 男公關俱樂部的歡樂日常
 38918 all 天穗之咲稻姬
-42896 all WIND BREAKER—防風少年—  Season 2
 37837 all WIND BREAKER—防風少年—
+42896 all WIND BREAKER—防風少年—  Season 2
 44660 all 夢幻遊戲
 43968 all 我們不可能成為戀人！絕對不行。（※似乎可行？）
 47569 all 學姊是男孩劇場版：雨後天晴
@@ -1875,8 +1875,8 @@
 6471 all 文豪 Stray Dogs 第二季
 8597 all 假面騎士平成 GENERATIONS Dr.Pac-Man 對 EX-AID ＆ Ghost with 傳奇騎士
 7610 all 劍姬神聖譚
-8272 all 劇場版 假面騎士 Drive SURPRISE FUTURE
 8273 all 超級英雄大戰 GP 假面騎士 3 號
+8272 all 劇場版 假面騎士 Drive SURPRISE FUTURE
 8274 all 假面騎士 1 號
 7581 all 愛麗絲與藏六
 7584 all 碧藍幻想
@@ -1928,6 +1928,6 @@
 790 all 蠟筆小新：大對決！機器人爸爸的反擊！
 1113 all Hello！！黃金拼圖
 804 all 魔法禁書目錄 Ⅱ
+878 all 三坪房間的侵略者！？
 1302 all 學園孤島
 1481 all 惡魔的謎語
-878 all 三坪房間的侵略者！？
