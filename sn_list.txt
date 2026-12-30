@@ -1,6 +1,8 @@
 53509 all 電影 哆啦A夢 大雄與銀河超特快列車
 53514 all 電影 哆啦A夢 大雄的南海大冒險
 53511 all 電影 哆啦A夢 大雄的發條城歷險記
+51859 all 假面騎士 MY-TH
+51853 all Battle Spirits [Re] 絕界之空
 44034 all 殺手旅店
 51890 all 和沒有信徒的女神大人一起攻略異世界
 51797 all 一覺醒來就有了最強裝備跟太空船 決定以自家獨棟建築為目標當傭兵自由過活
@@ -25,10 +27,8 @@
 51866 all 世界最強的魔女，就此開始
 51930 all 闇機 DARK MACHINE
 45591 all 彈珠汽水瓶裡的千歲同學
-51859 all 假面騎士 MY-TH
 51856 all 被放逐的作弊賦予魔術師享受隨心所欲的第二人生。
 51775 all The Anime「幻想水滸傳」
-51853 all Battle Spirits [Re] 絕界之空
 51850 all 超巡！超條前輩
 51847 all 冷淡的佐藤同學只對我撒嬌
 51844 all 亂世千金倪亞．利斯頓轉生為嬌弱千金的弒神武人華麗無雙錄
@@ -74,8 +74,8 @@
 52988 all 最後的鯨曲歌手
 11374 all 頭文字 D Legend2 -鬥走-
 11375 all 頭文字 D Legend3 -夢現-
-21030 all SERVANT × SERVICE 迷糊公務員
 26305 all 神薙
+21030 all SERVANT × SERVICE 迷糊公務員
 52441 all 嗚莓貓貓
 52979 all 劇場版 咒術迴戰 懷玉・玉折
 11373 all 頭文字 D Legend1 -覺醒-
@@ -125,8 +125,8 @@
 51586 all KERORO 軍曹 第三季
 12353 all 頭文字 D 1st stage
 23363 all RE-MAIN
-21946 all DOUBLE DECKER！道格＆基里爾
 48217 all 海螺小姐
+21946 all DOUBLE DECKER！道格＆基里爾
 23367 all 蓋特機器人 ARC
 23272 all 緋紅結繫
 49984 all 與妳相戀到生命盡頭
@@ -720,8 +720,8 @@
 41838 all 電影 假面騎士 GEATS 四人的 ACE 與黑狐
 41951 all 忍者神威
 41967 all 獨行俠大戰吸血丐幫
-41172 all 假面騎士 Gotchard
 41580 all Hello Kitty 與好朋友的超可愛大冒險
+41172 all 假面騎士 Gotchard
 41598 all 孤獨搖滾！團結 Band LIVE-恆星-
 34245 all 勇者赫魯庫
 34247 all 七魔劍支配天下
@@ -868,8 +868,8 @@
 39152 all 青春豬頭少年不會夢到紅書包女孩
 32344 all 魔王學院的不適任者～史上最強的魔王始祖，轉生就讀子孫們的學校～第二季
 38899 all 史上最強弟子兼一
-8786 all 寶石之國
 6413 all 我太受歡迎了該怎麼辦
+8786 all 寶石之國
 10085 all UQ HOLDER！悠久持有者！夏凜前輩不可告人的祕密
 8716 all UQ HOLDER！悠久持有者！-Amor Primus ～初戀～
 9638 all UQ HOLDER！悠久持有者！剎那永恆的初吻
